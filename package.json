@@ -35,7 +35,7 @@
   },
   "dependencies": {
     "@actions/core": "^2.0.3",
-    "glob": "^13.0.6",
+    "glob": "^15.0.19",
     "googleapis": "^171.4.0"
   }
 }
